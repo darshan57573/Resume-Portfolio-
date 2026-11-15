@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darshan K – AI &amp; Data Science Student</title>
+<meta name="description" content="Portfolio of Darshan K, B.Tech AI and Data Science student at KPR Institute of Engineering and Technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F6FC; --surface:#FFFFFF; --fg:#1B1550; --muted:#5B5886; --line:#DAD7EE;
+  --gold:#F5B000; --teal:#0E9F8E; --coral:#E8503F; --pink:#D6336C; --on-gold:#1B1550;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E0A2B; --surface:#171241; --fg:#F1EFFF; --muted:#A9A5D6; --line:#2C2766;
+    --gold:#FFC21F; --teal:#2DD4BF; --coral:#FF7A68; --pink:#F472A8; --on-gold:#1B1550;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E0A2B; --surface:#171241; --fg:#F1EFFF; --muted:#A9A5D6; --line:#2C2766;
+  --gold:#FFC21F; --teal:#2DD4BF; --coral:#FF7A68; --pink:#F472A8; --on-gold:#1B1550;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* hero */
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.hero h1{font:800 clamp(52px,13vw,128px)/0.95 Unbounded,"Arial Black",system-ui,sans-serif;margin:0;letter-spacing:-0.03em;
+  animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span{display:block;color:var(--gold);-webkit-text-stroke:0}
+.role{margin:28px 0 0;font:600 clamp(18px,3vw,24px)/1.4 Figtree,system-ui,sans-serif}
+.lede{max-width:34em;margin:12px 0 0;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--fg)}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.btn:hover{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero h1{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{display:grid;grid-template-columns:200px 1fr;gap:16px 40px;padding:48px 0;border-bottom:1px solid var(--line)}
+section>h2{margin:0;font:600 15px/1.4 Unbounded,system-ui,sans-serif;letter-spacing:0}
+section>h2::before{content:"";display:block;width:36px;height:4px;background:var(--gold);margin-bottom:12px}
+@media (max-width:700px){section{grid-template-columns:1fr}}
+
+.about p{margin:0 0 14px;max-width:38em}
+.skillrow{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin:22px 0 0}
+.skillrow dt{font-weight:700}
+.skillrow dd{margin:0;color:var(--muted)}
+@media (max-width:480px){.skillrow{grid-template-columns:1fr}.skillrow dd{margin-bottom:8px}}
+
+.proj{padding:0 0 28px 20px;margin:0 0 28px;border-left:5px solid var(--c)}
+.proj:last-child{margin-bottom:0;padding-bottom:0}
+.proj h3{margin:0 0 6px;font:700 20px/1.3 Figtree,system-ui,sans-serif}
+.proj p{margin:0 0 10px;max-width:40em;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{font-size:14px;font-weight:500;padding:3px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface)}
+
+.entry{margin:0 0 22px}
+.entry:last-child{margin-bottom:0}
+.entry h3{margin:0;font:700 18px/1.4 Figtree,system-ui,sans-serif}
+.entry .meta{margin:2px 0 0;color:var(--muted)}
+.entry .desc{margin:6px 0 0;max-width:40em}
+
+footer{padding:40px 0 56px;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <h1>Darshan <span>K</span></h1>
+    <p class="role">AI &amp; Data Science student</p>
+    <p class="lede">First-year B.Tech student at KPR Institute of Engineering and Technology, building practical software with Python and learning AI through projects and hackathons.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/darshan57573" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/darshan-k" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div>
+      <p>I’m a first-year Artificial Intelligence and Data Science student from Erode, Tamil Nadu, with a foundation in Python, C, C++, and Java.</p>
+      <p>I’m interested in developing practical technology solutions and continuously improving my programming, problem-solving, and AI skills through projects, hackathons, and hands-on learning.</p>
+      <dl class="skillrow">
+        <dt>Languages</dt><dd>Python, C, C++, Java</dd>
+        <dt>Tools</dt><dd>VS Code, Git, GitHub</dd>
+        <dt>Strengths</dt><dd>Quick learner, hard worker, ambitious</dd>
+        <dt>Spoken</dt><dd>English, Tamil</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div>
+      <article class="proj" style="--c:var(--teal)">
+        <h3>FreshMate: College Fresher Support Chatbot</h3>
+        <p>A beginner-friendly chatbot concept that helps freshers find common college information. It uses a dictionary-based knowledge base, keyword matching, and a simple Tkinter interface.</p>
+        <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+      </article>
+      <article class="proj" style="--c:var(--coral)">
+        <h3>City Wide AI Camera System</h3>
+        <p>A software-focused project concept for the Smart India Hackathon, exploring AI-based multi-camera analysis for urban traffic and vehicle-related insights.</p>
+        <ul class="tags"><li>Smart India Hackathon 2026</li><li>AI</li></ul>
+      </article>
+      <article class="proj" style="--c:var(--pink)">
+        <h3>Waste to Wealth</h3>
+        <p>A college project focused on creating a useful, presentable outcome from waste materials.</p>
+        <ul class="tags"><li>College Project Expo</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div>
+      <div class="entry">
+        <h3>KPR Institute of Engineering and Technology</h3>
+        <p class="meta">B.Tech in Artificial Intelligence and Data Science, 2026 to 2030, Coimbatore, Tamil Nadu</p>
+      </div>
+      <div class="entry">
+        <h3>Erode Hindu Kalvi Nilayam</h3>
+        <p class="meta">Higher Secondary (12th): 553/600 (92.17%). SSLC (10th): 466/500 (93.20%). Erode, Tamil Nadu</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div>
+      <div class="entry">
+        <h3>Advanced Diploma in Computer Application (ADCA)</h3>
+        <p class="meta">CSC Computer Education (P) Ltd., Erode Centre. Feb 2026 to Aug 2026. Grade: A</p>
+      </div>
+      <div class="entry">
+        <h3>NCC ‘A’ Certificate</h3>
+        <p class="meta">National Cadet Corps</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities">
+    <h2>College activities</h2>
+    <div>
+      <div class="entry">
+        <h3>Smart India Hackathon (SIH) 2026, internal round</h3>
+        <p class="desc">Took part in the college-level round with the City Wide AI Camera System, contributing to concept design, presentation, and documentation.</p>
+      </div>
+      <div class="entry">
+        <h3>College Project Expo</h3>
+        <p class="desc">Showcased Waste to Wealth, presenting a working concept and its potential impact to faculty and peers.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>To get in touch, message me on <a href="https://linkedin.com/in/darshan-k" target="_blank" rel="noopener">LinkedIn</a> or find my code on <a href="https://github.com/darshan57573" target="_blank" rel="noopener">GitHub</a>.</p>
+  </footer>
+</main>
+</body>
+      </html>
